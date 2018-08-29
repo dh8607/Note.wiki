@@ -37,6 +37,6 @@ Inverse projective mapping (IPM) 알고리즘은 카메라로 촬영한 영상�
 
 ## 3. Inverse Projective Mapping
 
-+ A. Implementation
+A. Implementation
 
-+ B. Examples
+B. Examples
