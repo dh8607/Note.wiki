@@ -12,6 +12,7 @@ Inverse projective mapping (IPM) 알고리즘은 카메라로 촬영한 영상�
     + 투영(projection)
 
     + 호모그래피(homography)
+
     Projective mapping은 한 평면(3차원 공간상의 평면)을 다른 평면(이미지 평면)으로 대응시키는 것을 말하며, 이때 두 평면의 대응관계를 호모그래피(homography)라고 한다.
 
 ## 2. Camera parameters
