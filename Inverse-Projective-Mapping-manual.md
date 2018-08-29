@@ -9,9 +9,10 @@ Inverse projective mapping (IPM) 알고리즘은 카메라로 촬영한 영상�
 
     핀홀카메라모델은 피사체에서 반사된 빛이 작은 구멍(pinhole)을 통해서 이미지 평면에 역상으로 투영되는 모델을 말한다.
 
-    + 투영(prjection)
+    + 투영(projection)
+
     + 호모그래피(homography)
-Projective mapping은 한 평면(3차원 공간상의 평면)을 다른 평면(이미지 평면)으로 대응시키는 것을 말하며, 이때 두 평면의 대응관계를 호모그래피(homography)라고 한다.
+    Projective mapping은 한 평면(3차원 공간상의 평면)을 다른 평면(이미지 평면)으로 대응시키는 것을 말하며, 이때 두 평면의 대응관계를 호모그래피(homography)라고 한다.
 
 ## 2. Camera parameters
 
